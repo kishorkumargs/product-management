@@ -1,0 +1,12 @@
+product_name,price
+Croissant,150.00
+Coffee,90.00
+FreeItem,0
+NegativeItem,-50
+,100
+NoPriceItem,
+Sandwich,200.00
+Tea,60.00
+Muffin,120.00
+OverpricedItem,99999999.99
+Tea,40

@@ -1,0 +1,13 @@
+name,email
+Alice,alice@test.com
+Bob,bob@test.com
+,emptyname@test.com
+NoEmailUser,
+AliceClone,alice@test.com
+InvalidEmail,not-an-email
+Charlie,charlie@test.com
+David,david@test.com
+Eva,eva@test.com
+,
+John,john@test.com
+David,
